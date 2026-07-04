@@ -9,9 +9,11 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20260702.1",
+    "autocannon": "^8.0.0",
+    "k6": "^0.0.0",
     "typescript": "^6.0.3",
     "wrangler": "^4.106.0"
   },
